@@ -1,0 +1,6 @@
+{
+  "name": "FolioCV",
+  "description": "Create, customize, and export professional CVs as shareable PDF files with curated templates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

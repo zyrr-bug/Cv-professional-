@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">FolioCV</string>
+    <string name="nav_my_cvs">My CVs</string>
+    <string name="nav_templates">Templates</string>
+    <string name="home_headline">Craft your CV</string>
+    <string name="home_subhead">Fill in your details, pick or upload a template, and share a print-ready PDF.</string>
+    <string name="btn_create_cv">New Blank CV</string>
+    <string name="btn_try_sample">Start with Sample</string>
+    <string name="empty_cv_title">No CVs saved yet</string>
+    <string name="empty_cv_subtitle">Start from a clean slate or explore an editable sample resume in seconds.</string>
+    <string name="templates_headline">Templates &amp; Upload</string>
+    <string name="templates_subhead">Choose a curated layout or upload your own template file or letterhead.</string>
+    <string name="upload_section_title">Upload Template</string>
+    <string name="upload_section_desc">Import a template JSON preset, upload a custom letterhead/banner image, or build your own template style.</string>
+    <string name="btn_upload_file">Upload File (JSON / Image)</string>
+    <string name="btn_create_custom_template">Build Custom Template</string>
+    <string name="btn_preview_pdf">Preview &amp; PDF</string>
+    <string name="btn_share_pdf">Share PDF</string>
+    <string name="btn_save_pdf">Save PDF</string>
+    <string name="btn_open_pdf">Open PDF</string>
+</resources>
